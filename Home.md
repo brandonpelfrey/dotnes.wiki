@@ -2,6 +2,9 @@ Welcome to the dotnes wiki!
 
 ## General Emulation Workflow
 
+### NES Opcodes reference
+http://www.obelisk.demon.co.uk/6502/reference.html
+
 ## Developer Setup
 ### Windows
 * Install [Visual Studio 2015 Community Edition](https://www.visualstudio.com/en-us/downloads/visual-studio-2015-downloads-vs.aspx). Choose custom installation; You don't really need anything extra other than the GitHub extension which will make interactions with GitHub stupidly easy.
